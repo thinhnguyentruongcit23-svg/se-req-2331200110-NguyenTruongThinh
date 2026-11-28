@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:17:12.389Z",
+  "savedAt": "2026-11-28T07:18:05.453Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -42,6 +42,16 @@
       "id": "bf2a8fe6-b3ca-4fc8-ba77-6bea48226d14",
       "title": "Receive Daily Special Notifications",
       "description": "As a Student, I want to receive push notifications about the daily cafeteria special and its discount at 11:30 AM, so that I can learn about available promotions and decide what to order.\n\nAcceptance Criteria:\n\n1. The system must send a push notification to students at 11:30 AM announcing the daily special.\n\n2. The notification must clearly display the name of the daily special.\n\n3. The notification must include information about the available discount.\n\n4. When a student receives the notificati",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "67a7ed78-4e1c-424f-90f6-1243ecd90aa9",
+      "title": "Manage Food Availability",
+      "description": "As a Chef, I want to update the availability status of food items and mark unavailable items as \"Sold Out\", so that students cannot order food that is no longer available.\n\nAcceptance Criteria:\n\n1. Given that a Chef is authorized, when they mark a food item as \"Sold Out\", the system updates the item's availability status.\n\n2. When an item is marked as \"Sold Out\", the student-facing menu must display its updated status.\n\n3. Given that a food item is marked as \"Sold Out\", when a student attempts t",
       "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
       "status": "todo",
       "type": "User Story",
