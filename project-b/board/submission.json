@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:04:00.670Z",
+  "savedAt": "2026-11-28T07:05:01.437Z",
   "groups": [
     {
       "id": "69955e7f-0837-4220-868b-8914cfa4f95b",
@@ -52,6 +52,16 @@
       "id": "a5ca5f80-c070-4ee6-a16f-e48a2215932f",
       "title": "Select a Safe Exchange Zone",
       "description": "As a Student, I want to select a designated Safe Exchange Zone before chatting with another user, so that I can arrange in-person transactions at a safer campus location.\n\nAcceptance Criteria:\n\n1. When a student initiates a conversation about an item, the system displays a list of designated Safe Exchange Zones.\n\n2. The student must select one Safe Exchange Zone before the system allows the conversation to begin.\n\n3. Given that the student has not selected a Safe Exchange Zone, the system must p",
+      "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "fea80545-99ce-4b85-a3f9-f121e6309d5c",
+      "title": "Manage Safe Exchange Zones",
+      "description": "As a Campus Safety Staff member, I want to manage the list of designated Safe Exchange Zones, so that students can choose approved locations for their in-person marketplace transactions.\n\nAcceptance Criteria:\n\n1. Given that a staff member has administrator authorization, when they add a new Safe Exchange Zone with a valid location name, the system saves and displays the new location.\n\n2. Authorized staff must be able to update the information of an existing Safe Exchange Zone.\n\n3. Authorized sta",
       "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
       "status": "todo",
       "type": "User Story",
