@@ -5,8 +5,8 @@ const STATUSES = [
   { id: "done", label: "Done" }
 ];
 
-const STORAGE_KEY = "professional-kanban-board";
-const LAST_SAVED_KEY = "professional-kanban-board-last-saved";
+const STORAGE_KEY = "unidine-kanban-board";
+const LAST_SAVED_KEY = "unidine-kanban-board-last-saved";
 const ANALYSIS_FIELDS = [
   "ambiguity1",
   "ambiguity2",

@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:08:50.822Z",
+  "groups": [
+    {
+      "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "68291dff-6949-4b44-b67e-470c03146bef",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Chef requires the ability to mark a food item as \"Sold Out\" instantly. However, the requirement does not define how quickly this status must appear on the student menu, whether the change must also update active carts and other ordering screens, or what should happen when a student has already selected the item but has not submitted the order. These details must be clarified to ensure that unavailable food cannot continue to be ordered after the kitchen marks it as sold out.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
