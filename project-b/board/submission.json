@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:49:53.502Z",
+  "groups": [
+    {
+      "id": "69955e7f-0837-4220-868b-8914cfa4f95b",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "43c59fc5-a6fc-4a73-b499-871c7889d360",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "7922bf05-f9a7-47e2-90f0-e93524405a07",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The requirement states that students should be able to scan product barcodes using their phone cameras when creating listings. However, it does not specify which barcode formats are supported, whether the system should automatically retrieve product information such as the title and ISBN, or what should happen when a barcode cannot be recognized. These details must be clarified to ensure that the barcode scanning feature works consistently and provides a reliable listing creation experience.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
