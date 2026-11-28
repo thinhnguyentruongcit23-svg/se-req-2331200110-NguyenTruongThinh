@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:27:42.879Z",
+  "savedAt": "2026-11-28T06:30:07.671Z",
   "groups": [
     {
       "id": "29e092c5-4530-4ebd-91aa-ea6d4b810a28",
@@ -42,6 +42,16 @@
       "id": "1039078c-1320-467b-8031-f978eefbbdb8",
       "title": "Arrange Courses in an Academic Calendar",
       "description": "As a Student, I want to drag and drop courses into an academic calendar, so that I can visualize my class schedule and check whether selected courses fit my timetable.\n\nAcceptance Criteria:\n\n1. Given that a student has selected a course, when they drag the course into the calendar, the system displays it in the selected time slot.\n\n2. The calendar must display course information, including the course name, day, and class time.\n\n3. Given that two selected courses have overlapping class times, whe",
+      "groupId": "1d089bec-7c46-4ed9-897d-f4b3b5bd14e0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "63ea9745-251f-40e2-b98e-8eea6eeb5096",
+      "title": "Check Live Course Availability",
+      "description": "As a Student, I want to check the current availability of courses using live database information, so that I can make informed decisions when planning my academic schedule.\n\nAcceptance Criteria:\n\n1. When a student views a course, the system retrieves its latest availability status from the live database.\n\n2. The system must clearly display whether a course is Available, Full, or Availability Unknown.\n\n3. Given that a course is full, when a student attempts to register for it, the system must pre",
       "groupId": "1d089bec-7c46-4ed9-897d-f4b3b5bd14e0",
       "status": "todo",
       "type": "User Story",
