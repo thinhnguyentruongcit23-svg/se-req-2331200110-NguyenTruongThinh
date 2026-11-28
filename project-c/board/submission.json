@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:15:24.557Z",
+  "savedAt": "2026-11-28T07:17:12.389Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -32,6 +32,16 @@
       "id": "1fe43c90-95d0-48ca-b6f5-0cad948f9d65",
       "title": "Place a Food Order",
       "description": "As a Student, I want to order food using my mobile phone, so that I can place my order before reaching the cafeteria and reduce the time spent waiting in line.\n\nAcceptance Criteria:\n\n1. Given that a student opens the cafeteria menu, when they select an available food item, the system allows them to add it to their order.\n\n2. The student must be able to review the selected food items before submitting the order.\n\n3. Given that the student submits a valid order, the system records the order and di",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "bf2a8fe6-b3ca-4fc8-ba77-6bea48226d14",
+      "title": "Receive Daily Special Notifications",
+      "description": "As a Student, I want to receive push notifications about the daily cafeteria special and its discount at 11:30 AM, so that I can learn about available promotions and decide what to order.\n\nAcceptance Criteria:\n\n1. The system must send a push notification to students at 11:30 AM announcing the daily special.\n\n2. The notification must clearly display the name of the daily special.\n\n3. The notification must include information about the available discount.\n\n4. When a student receives the notificati",
       "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
       "status": "todo",
       "type": "User Story",
