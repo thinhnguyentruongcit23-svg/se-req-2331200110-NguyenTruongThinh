@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:08:50.822Z",
+  "savedAt": "2026-11-28T07:11:05.869Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The Chef requires the ability to mark a food item as \"Sold Out\" instantly. However, the requirement does not define how quickly this status must appear on the student menu, whether the change must also update active carts and other ordering screens, or what should happen when a student has already selected the item but has not submitted the order. These details must be clarified to ensure that unavailable food cannot continue to be ordered after the kitchen marks it as sold out.",
-    "ambiguity2": "",
+    "ambiguity2": "The IT Infrastructure Team requires the kitchen display system to continue operating offline for at least 10 minutes and synchronize data when the internet connection is restored. However, the requirement does not specify which operations must remain available during offline mode, how incoming orders should be stored temporarily, or how the system should handle synchronization conflicts when the connection returns. These details must be clarified to ensure that kitchen staff can continue processing orders reliably during network interruptions.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
