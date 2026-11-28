@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:16:15.630Z",
+  "savedAt": "2026-11-28T06:23:36.367Z",
   "groups": [
     {
       "id": "29e092c5-4530-4ebd-91aa-ea6d4b810a28",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "44f14cab-5335-4834-9292-fcc9477ed21f",
+      "title": "Create a Four-Year Academic Roadmap",
+      "description": "As a Student, I want to add courses to a four-year academic roadmap, so that I can plan my academic journey and prepare for graduation on time.\n\nAcceptance Criteria:\n\n1. Given a logged-in student, when they select a course and an academic term, the system adds the course to the selected term in their roadmap.\n\n2. Given that future course availability is unknown, when the student adds the course to the roadmap, the system allows it and displays an \"Availability Unknown\" status.\n\n3. When the stude",
+      "groupId": "1d089bec-7c46-4ed9-897d-f4b3b5bd14e0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The requirement states that the system should warn students when they choose a class starting at 8:00 AM. However, it is unclear whether the warning should apply only to classes starting exactly at 8:00 AM or also to earlier classes. The requirement does not specify when the warning should appear, what information it should display, or whether students can ignore the warning and continue adding the class to their schedule. These details must be clarified before implementation.",
     "ambiguity2": "The Head of Advising wants advisors to manually override course prerequisites when a student has special permission. However, the requirement does not define what qualifies as special permission, who is authorized to grant or verify it, or whether the override applies to only one course or multiple courses. These rules must be clarified so that developers can implement the override function correctly and prevent unauthorized prerequisite changes.",
