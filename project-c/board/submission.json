@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:14:21.309Z",
+  "savedAt": "2026-11-28T07:15:24.557Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -22,6 +22,16 @@
       "id": "e576a931-9a3b-40ec-b462-8e778ff62d3c",
       "title": "Filter Menu by Allergens",
       "description": "As a Student with a food allergy, I want to filter the entire cafeteria menu to exclude foods containing specific allergens, so that I can easily identify food options that meet my dietary safety requirements.\n\nAcceptance Criteria:\n\n1. Given that a student opens the cafeteria menu, when they select the \"No Peanuts\" filter, the system displays only food items that do not contain peanuts.\n\n2. Given that a food item contains peanuts, when the \"No Peanuts\" filter is enabled, the system must exclude",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "1fe43c90-95d0-48ca-b6f5-0cad948f9d65",
+      "title": "Place a Food Order",
+      "description": "As a Student, I want to order food using my mobile phone, so that I can place my order before reaching the cafeteria and reduce the time spent waiting in line.\n\nAcceptance Criteria:\n\n1. Given that a student opens the cafeteria menu, when they select an available food item, the system allows them to add it to their order.\n\n2. The student must be able to review the selected food items before submitting the order.\n\n3. Given that the student submits a valid order, the system records the order and di",
       "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
       "status": "todo",
       "type": "User Story",
