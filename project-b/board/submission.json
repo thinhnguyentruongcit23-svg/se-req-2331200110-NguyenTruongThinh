@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:03:06.646Z",
+  "savedAt": "2026-11-28T07:04:00.670Z",
   "groups": [
     {
       "id": "69955e7f-0837-4220-868b-8914cfa4f95b",
@@ -42,6 +42,16 @@
       "id": "4b9def44-fbfb-426d-a3f8-7f874e5d03b3",
       "title": "Scan Product Barcode",
       "description": "As a Student, I want to scan a product barcode using my phone camera, so that I can enter textbook information without manually typing the ISBN and title.\n\nAcceptance Criteria:\n\n1. Given that a student is creating a textbook listing, when they select the barcode scanning option, the system requests access to the phone camera.\n\n2. Given that camera access is granted, when the student scans a supported barcode, the system retrieves the corresponding ISBN and textbook title.\n\n3. When the barcode is",
+      "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "a5ca5f80-c070-4ee6-a16f-e48a2215932f",
+      "title": "Select a Safe Exchange Zone",
+      "description": "As a Student, I want to select a designated Safe Exchange Zone before chatting with another user, so that I can arrange in-person transactions at a safer campus location.\n\nAcceptance Criteria:\n\n1. When a student initiates a conversation about an item, the system displays a list of designated Safe Exchange Zones.\n\n2. The student must select one Safe Exchange Zone before the system allows the conversation to begin.\n\n3. Given that the student has not selected a Safe Exchange Zone, the system must p",
       "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
       "status": "todo",
       "type": "User Story",
