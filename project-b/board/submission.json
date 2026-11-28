@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:56:26.990Z",
+  "savedAt": "2026-11-28T06:59:39.366Z",
   "groups": [
     {
       "id": "69955e7f-0837-4220-868b-8914cfa4f95b",
@@ -22,8 +22,8 @@
     "ambiguity1": "The requirement states that students should be able to scan product barcodes using their phone cameras when creating listings. However, it does not specify which barcode formats are supported, whether the system should automatically retrieve product information such as the title and ISBN, or what should happen when a barcode cannot be recognized. These details must be clarified to ensure that the barcode scanning feature works consistently and provides a reliable listing creation experience.",
     "ambiguity2": "The requirement states that students should be able to auction items instead of only setting fixed prices. However, it does not specify how the auction process should work, including the auction duration, starting bid, minimum bid increments, or how the winning bidder is determined. It is also unclear what should happen when an auction ends without receiving any bids. These rules must be clarified before developers can implement a consistent and reliable auction feature.",
     "conflictSolution": "The conflict can be resolved by separating marketplace services from payment processing. The application should allow students to list items, communicate with buyers, and arrange transactions, but it must not process payments or collect money. Buyers and sellers should complete payments directly through external methods such as Venmo or cash. The proposed 2% transaction fee should not be implemented because the University Legal Team prohibits the university from handling money. The Student Union can explore alternative funding methods that do not require the application to process or collect payments. Any future fee model must receive legal approval before implementation.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "The system shall ensure that only users with valid university .edu email addresses can create marketplace accounts. It must protect user account information and marketplace data from unauthorized access.",
+    "nfr2": "The system shall prioritize user safety during in-person transactions. Users must select a designated Safe Exchange Zone before they are allowed to start a conversation with another user about an item.",
+    "nfr3": "The system shall comply with the university's financial restrictions by not processing payments. All transactions must be completed directly between students through external methods such as Venmo or cash."
   }
 }
