@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:23:36.367Z",
+  "savedAt": "2026-11-28T06:26:01.287Z",
   "groups": [
     {
       "id": "29e092c5-4530-4ebd-91aa-ea6d4b810a28",
@@ -22,6 +22,16 @@
       "id": "44f14cab-5335-4834-9292-fcc9477ed21f",
       "title": "Create a Four-Year Academic Roadmap",
       "description": "As a Student, I want to add courses to a four-year academic roadmap, so that I can plan my academic journey and prepare for graduation on time.\n\nAcceptance Criteria:\n\n1. Given a logged-in student, when they select a course and an academic term, the system adds the course to the selected term in their roadmap.\n\n2. Given that future course availability is unknown, when the student adds the course to the roadmap, the system allows it and displays an \"Availability Unknown\" status.\n\n3. When the stude",
+      "groupId": "1d089bec-7c46-4ed9-897d-f4b3b5bd14e0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "9ad4c184-1330-42e9-90f8-5d6729b532a5",
+      "title": "Validate Course Prerequisites",
+      "description": "As a Student, I want the system to check course prerequisites before adding a course to my academic roadmap, so that I can plan my courses in the correct academic order and avoid taking courses without meeting their requirements.\n\nAcceptance Criteria:\n\n1. Given that a student selects a course, when the system checks its prerequisites, the system must compare the requirements with the student's completed courses and planned courses in earlier academic terms.\n\n2. Given that all prerequisites have",
       "groupId": "1d089bec-7c46-4ed9-897d-f4b3b5bd14e0",
       "status": "todo",
       "type": "User Story",
