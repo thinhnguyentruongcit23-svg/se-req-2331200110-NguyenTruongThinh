@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:00:52.838Z",
+  "savedAt": "2026-11-28T07:02:08.798Z",
   "groups": [
     {
       "id": "69955e7f-0837-4220-868b-8914cfa4f95b",
@@ -22,6 +22,16 @@
       "id": "edcad2d6-7ba3-4aec-8f29-9dad7ea1f608",
       "title": "Create a Marketplace Account",
       "description": "As a Student, I want to create a marketplace account using my valid university .edu email address, so that I can access the campus marketplace and trade items with other university members.\n\nAcceptance Criteria:\n\n1. Given that a student enters a valid .edu email address, when they submit the registration form, the system allows the registration to proceed.\n\n2. Given that a user enters an email address that does not end with .edu, when they submit the registration form, the system rejects the reg",
+      "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "c20a017a-74ac-4b6b-bdaa-fd892a5d745e",
+      "title": "Create a Product Listing",
+      "description": "As a Student, I want to create a marketplace listing for items I want to sell, so that other university students can discover and purchase my second-hand items.\n\nAcceptance Criteria:\n\n1. Given that a student is logged in, when they enter the required item information, the system allows them to create a product listing.\n\n2. Each listing must contain an item title, description, and price.\n\n3. Students must be able to select whether an item is offered at a fixed price or as an auction listing.\n\n4.",
       "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
       "status": "todo",
       "type": "User Story",
