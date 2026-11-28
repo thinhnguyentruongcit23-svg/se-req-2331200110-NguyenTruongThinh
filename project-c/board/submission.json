@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:18:57.501Z",
+  "savedAt": "2026-11-28T07:19:54.877Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -65,6 +65,36 @@
       "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4db562fa-ad39-4b82-8652-9c25820ed631",
+      "title": "NFR Epic 1: The Kitchen Display System shall continue operating without crashing f",
+      "description": "The Kitchen Display System shall continue operating without crashing for at least 10 minutes during an internet connection failure. It must temporarily maintain order information and synchronize the stored data automatically when the internet connection is restored.",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "a82a0755-682e-4260-be55-d685d24e4803",
+      "title": "NFR Epic 2: The system shall propagate a Sold Out status to the student-facing men",
+      "description": "The system shall propagate a Sold Out status to the student-facing menu immediately after the Chef updates an item's availability, preventing students from continuing to order unavailable food items.",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b71093ad-dd3b-48c9-83b9-f47eca53c6a2",
+      "title": "NFR Epic 3: The system shall provide accurate and consistent allergen filtering ac",
+      "description": "The system shall provide accurate and consistent allergen filtering across the entire cafeteria menu. When a student enables the \"No Peanuts\" filter, all menu items containing peanuts must be excluded from the displayed results.",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
