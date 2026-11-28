@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The requirement states that the system should warn students when they choose a class starting at 8:00 AM. However, it is unclear whether the warning should apply only to classes starting exactly at 8:00 AM or also to earlier classes. The requirement does not specify when the warning should appear, what information it should display, or whether students can ignore the warning and continue adding the class to their schedule. These details must be clarified before implementation.",
     "ambiguity2": "The Head of Advising wants advisors to manually override course prerequisites when a student has special permission. However, the requirement does not define what qualifies as special permission, who is authorized to grant or verify it, or whether the override applies to only one course or multiple courses. These rules must be clarified so that developers can implement the override function correctly and prevent unauthorized prerequisite changes.",
-    "conflictSolution": "",
+    "conflictSolution": "The conflict can be resolved by separating long-term academic planning from actual course registration. Students should be allowed to add courses to a four-year roadmap even when future course availability is unknown. The system should label these courses as Availability Unknown. Before a student registers for a course, the system must check the live database. If the course is full, registration must be blocked and the student must be notified. This allows students to plan ahead while ensuring that actual registration follows current course availability.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
