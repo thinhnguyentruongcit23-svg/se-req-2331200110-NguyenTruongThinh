@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:49:53.502Z",
+  "savedAt": "2026-11-28T06:55:43.278Z",
   "groups": [
     {
       "id": "69955e7f-0837-4220-868b-8914cfa4f95b",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The requirement states that students should be able to scan product barcodes using their phone cameras when creating listings. However, it does not specify which barcode formats are supported, whether the system should automatically retrieve product information such as the title and ISBN, or what should happen when a barcode cannot be recognized. These details must be clarified to ensure that the barcode scanning feature works consistently and provides a reliable listing creation experience.",
-    "ambiguity2": "",
+    "ambiguity2": "The requirement states that students should be able to auction items instead of only setting fixed prices. However, it does not specify how the auction process should work, including the auction duration, starting bid, minimum bid increments, or how the winning bidder is determined. It is also unclear what should happen when an auction ends without receiving any bids. These rules must be clarified before developers can implement a consistent and reliable auction feature.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
