@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:18:05.453Z",
+  "savedAt": "2026-11-28T07:18:57.501Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -52,6 +52,16 @@
       "id": "67a7ed78-4e1c-424f-90f6-1243ecd90aa9",
       "title": "Manage Food Availability",
       "description": "As a Chef, I want to update the availability status of food items and mark unavailable items as \"Sold Out\", so that students cannot order food that is no longer available.\n\nAcceptance Criteria:\n\n1. Given that a Chef is authorized, when they mark a food item as \"Sold Out\", the system updates the item's availability status.\n\n2. When an item is marked as \"Sold Out\", the student-facing menu must display its updated status.\n\n3. Given that a food item is marked as \"Sold Out\", when a student attempts t",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0c6618bc-f89d-43b1-ac79-70d5c09909f8",
+      "title": "View Incoming Kitchen Orders",
+      "description": "As a Kitchen Staff member, I want to view incoming student orders on the kitchen display system, so that I can see orders as they are submitted and prepare them efficiently.\n\nAcceptance Criteria:\n\n1. Given that a student successfully submits an order, the system displays that order on the kitchen display system.\n\n2. When multiple students submit orders, the kitchen display system displays all submitted orders.\n\n3. Given that a new order is submitted, the system adds it to the kitchen display wit",
       "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
       "status": "todo",
       "type": "User Story",
