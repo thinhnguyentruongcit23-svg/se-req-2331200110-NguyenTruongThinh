@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T05:47:13.175Z",
+  "savedAt": "2026-11-28T06:01:46.479Z",
   "groups": [
     {
       "id": "29e092c5-4530-4ebd-91aa-ea6d4b810a28",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The requirement states that the system should warn students when they choose a class starting at 8:00 AM. However, it is unclear whether the warning should apply only to classes starting exactly at 8:00 AM or also to earlier classes. The requirement does not specify when the warning should appear, what information it should display, or whether students can ignore the warning and continue adding the class to their schedule. These details must be clarified before implementation.",
-    "ambiguity2": "",
+    "ambiguity2": "The Head of Advising wants advisors to manually override course prerequisites when a student has special permission. However, the requirement does not define what qualifies as special permission, who is authorized to grant or verify it, or whether the override applies to only one course or multiple courses. These rules must be clarified so that developers can implement the override function correctly and prevent unauthorized prerequisite changes.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
