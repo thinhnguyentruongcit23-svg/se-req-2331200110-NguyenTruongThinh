@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:13:04.557Z",
+  "savedAt": "2026-11-28T07:14:21.309Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "e576a931-9a3b-40ec-b462-8e778ff62d3c",
+      "title": "Filter Menu by Allergens",
+      "description": "As a Student with a food allergy, I want to filter the entire cafeteria menu to exclude foods containing specific allergens, so that I can easily identify food options that meet my dietary safety requirements.\n\nAcceptance Criteria:\n\n1. Given that a student opens the cafeteria menu, when they select the \"No Peanuts\" filter, the system displays only food items that do not contain peanuts.\n\n2. Given that a food item contains peanuts, when the \"No Peanuts\" filter is enabled, the system must exclude",
+      "groupId": "e09e9e3b-f7e5-4cc5-8d49-324b975492ba",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Chef requires the ability to mark a food item as \"Sold Out\" instantly. However, the requirement does not define how quickly this status must appear on the student menu, whether the change must also update active carts and other ordering screens, or what should happen when a student has already selected the item but has not submitted the order. These details must be clarified to ensure that unavailable food cannot continue to be ordered after the kitchen marks it as sold out.",
     "ambiguity2": "The IT Infrastructure Team requires the kitchen display system to continue operating offline for at least 10 minutes and synchronize data when the internet connection is restored. However, the requirement does not specify which operations must remain available during offline mode, how incoming orders should be stored temporarily, or how the system should handle synchronization conflicts when the connection returns. These details must be clarified to ensure that kitchen staff can continue processing orders reliably during network interruptions.",
