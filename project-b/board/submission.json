@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:02:08.798Z",
+  "savedAt": "2026-11-28T07:03:06.646Z",
   "groups": [
     {
       "id": "69955e7f-0837-4220-868b-8914cfa4f95b",
@@ -32,6 +32,16 @@
       "id": "c20a017a-74ac-4b6b-bdaa-fd892a5d745e",
       "title": "Create a Product Listing",
       "description": "As a Student, I want to create a marketplace listing for items I want to sell, so that other university students can discover and purchase my second-hand items.\n\nAcceptance Criteria:\n\n1. Given that a student is logged in, when they enter the required item information, the system allows them to create a product listing.\n\n2. Each listing must contain an item title, description, and price.\n\n3. Students must be able to select whether an item is offered at a fixed price or as an auction listing.\n\n4.",
+      "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4b9def44-fbfb-426d-a3f8-7f874e5d03b3",
+      "title": "Scan Product Barcode",
+      "description": "As a Student, I want to scan a product barcode using my phone camera, so that I can enter textbook information without manually typing the ISBN and title.\n\nAcceptance Criteria:\n\n1. Given that a student is creating a textbook listing, when they select the barcode scanning option, the system requests access to the phone camera.\n\n2. Given that camera access is granted, when the student scans a supported barcode, the system retrieves the corresponding ISBN and textbook title.\n\n3. When the barcode is",
       "groupId": "43c59fc5-a6fc-4a73-b499-871c7889d360",
       "status": "todo",
       "type": "User Story",
