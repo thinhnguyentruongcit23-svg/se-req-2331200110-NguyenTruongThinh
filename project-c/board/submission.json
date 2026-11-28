@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:11:55.862Z",
+  "savedAt": "2026-11-28T07:13:04.557Z",
   "groups": [
     {
       "id": "823855a8-1392-4126-b708-cc6e541f3f6e",
@@ -22,8 +22,8 @@
     "ambiguity1": "The Chef requires the ability to mark a food item as \"Sold Out\" instantly. However, the requirement does not define how quickly this status must appear on the student menu, whether the change must also update active carts and other ordering screens, or what should happen when a student has already selected the item but has not submitted the order. These details must be clarified to ensure that unavailable food cannot continue to be ordered after the kitchen marks it as sold out.",
     "ambiguity2": "The IT Infrastructure Team requires the kitchen display system to continue operating offline for at least 10 minutes and synchronize data when the internet connection is restored. However, the requirement does not specify which operations must remain available during offline mode, how incoming orders should be stored temporarily, or how the system should handle synchronization conflicts when the connection returns. These details must be clarified to ensure that kitchen staff can continue processing orders reliably during network interruptions.",
     "conflictSolution": "The conflict can be resolved by applying students' allergy preferences to both the cafeteria menu and promotional notifications. When a student enables the \"No Peanuts\" filter, the system must hide peanut-containing items from the menu and must not send promotional notifications advertising those items to that student. The Marketing Department can still send the daily special discount notification at 11:30 AM, but only to students whose allergy preferences are compatible with the promoted item. If the ingredient information is unavailable or cannot be verified, the system must not promote the item to students with the relevant allergy restriction. This solution supports marketing activities while prioritizing student safety.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "The Kitchen Display System shall continue operating without crashing for at least 10 minutes during an internet connection failure. It must temporarily maintain order information and synchronize the stored data automatically when the internet connection is restored.",
+    "nfr2": "The system shall propagate a Sold Out status to the student-facing menu immediately after the Chef updates an item's availability, preventing students from continuing to order unavailable food items.",
+    "nfr3": "The system shall provide accurate and consistent allergen filtering across the entire cafeteria menu. When a student enables the \"No Peanuts\" filter, all menu items containing peanuts must be excluded from the displayed results."
   }
 }
